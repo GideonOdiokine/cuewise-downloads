@@ -15,5 +15,5 @@ in the release notes before installing; preview builds may be unsigned.
 
 The official website is <https://cuewise-website.onrender.com/#desktop>.
 
-Gidy AI was called Shadow AI, and before that Cuewise. Releases up to 1.4.1
-carry those names.
+Gidy AI was called Shadow AI, and before that Cuewise. Only the current
+version is offered here; earlier releases have been removed.
